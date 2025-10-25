@@ -1,0 +1,6 @@
+Number of samples per cluster:
+Cluster
+0    3726
+1    3215
+2    3053
+Name: count, dtype: int64
